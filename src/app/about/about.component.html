@@ -1,0 +1,41 @@
+<section id="apropos" class="about section">
+  <div class="container">
+    <div class="about-content">
+      <div class="about-text scroll-animate">
+        <h2 class="section-title">À PROPOS DE NOUS</h2>
+        <p class="about-description">
+          Sama Nourou Company est une entreprise spécialisée dans le nettoyage professionnel de haute qualité.
+          Forts de plusieurs années d'expérience, nous mettons notre savoir-faire au service de nos clients
+          pour redonner éclat et propreté à leurs surfaces.
+        </p>
+        <div class="advantages-grid">
+          <div *ngFor="let advantage of advantages" class="advantage-card">
+            <div class="advantage-icon">
+              <i [class]="advantage.icon"></i>
+            </div>
+            <h3>{{ advantage.title }}</h3>
+            <p>{{ advantage.description }}</p>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-item">
+            <div class="stat-number">10+</div>
+            <div class="stat-label">Années d'expérience</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">5000+</div>
+            <div class="stat-label">Projets réalisés</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Clients satisfaits</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-image scroll-animate">
+        <img [src]="aboutImage" alt="Équipe professionnelle de nettoyage">
+        <div class="image-overlay"></div>
+      </div>
+    </div>
+  </div>
+</section>

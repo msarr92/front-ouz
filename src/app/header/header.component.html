@@ -1,0 +1,39 @@
+<header [class.scrolled]="isScrolled" class="header">
+  <div class="container">
+    <div class="header-content">
+      <div class="logo" (click)="scrollTo('accueil')">
+        <i class="fas fa-broom"></i>
+        <span>Sama Nourou Company</span>
+      </div>
+
+      <button class="mobile-menu-btn" (click)="toggleMenu()" [class.active]="isMenuOpen">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav [class.active]="isMenuOpen">
+        <ul>
+          <li [class.active]="activeSection === 'accueil'">
+            <a (click)="scrollTo('accueil')">Accueil</a>
+          </li>
+          <li [class.active]="activeSection === 'services'">
+            <a (click)="scrollTo('services')">Services</a>
+          </li>
+          <li [class.active]="activeSection === 'apropos'">
+            <a (click)="scrollTo('apropos')">À propos</a>
+          </li>
+          <li [class.active]="activeSection === 'contact'">
+            <a (click)="scrollTo('contact')">Contact</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="dark-mode-toggle" (click)="onToggleDarkMode()">
+        <i [class]="isDarkMode ? 'fas fa-sun' : 'fas fa-moon'"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-overlay" *ngIf="isMenuOpen" (click)="closeMenu()"></div>

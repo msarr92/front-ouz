@@ -1,0 +1,105 @@
+<section id="contact" class="contact section">
+  <div class="container">
+    <h2 class="section-title scroll-animate">Contactez-nous</h2>
+    <p class="section-subtitle scroll-animate">
+      Une question ? Un devis ? N'hésitez pas à nous contacter
+    </p>
+
+    <div class="contact-content">
+      <div class="contact-info scroll-animate">
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fas fa-phone-alt"></i>
+          </div>
+          <h3>Téléphone</h3>
+          <p>+221 78 123 45 67</p>
+          <button class="btn-call" (click)="callPhone()">
+            <i class="fas fa-phone"></i> Appeler
+          </button>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fab fa-whatsapp"></i>
+          </div>
+          <h3>WhatsApp</h3>
+          <p>+221 78 123 45 67</p>
+          <button class="btn-whatsapp" (click)="openWhatsApp()">
+            <i class="fab fa-whatsapp"></i> WhatsApp
+          </button>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <h3>Email</h3>
+          <p>contact&#64;samanourou.com</p>
+          <button class="btn-email" (click)="window.location.href='mailto:contact@samanourou.com'">
+            <i class="fas fa-envelope"></i> Envoyer un email
+          </button>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <h3>Adresse</h3>
+          <p>Dakar, Sénégal</p>
+          <button class="btn-map" (click)="window.open('https://maps.google.com/?q=Dakar+Sénégal', '_blank')">
+            <i class="fas fa-map-marker-alt"></i> Voir sur la carte
+          </button>
+        </div>
+      </div>
+
+      <div class="contact-form scroll-animate">
+        <form (ngSubmit)="onSubmit()">
+          <div class="form-group">
+            <input type="text"
+                   id="name"
+                   [(ngModel)]="contactInfo.name"
+                   name="name"
+                   required
+                   placeholder="Votre nom complet">
+            <i class="fas fa-user"></i>
+          </div>
+
+          <div class="form-group">
+            <input type="email"
+                   id="email"
+                   [(ngModel)]="contactInfo.email"
+                   name="email"
+                   required
+                   placeholder="Votre email">
+            <i class="fas fa-envelope"></i>
+          </div>
+
+          <div class="form-group">
+            <textarea id="message"
+                      [(ngModel)]="contactInfo.message"
+                      name="message"
+                      required
+                      rows="5"
+                      placeholder="Votre message..."></textarea>
+            <i class="fas fa-pencil-alt"></i>
+          </div>
+
+          <button type="submit" class="btn-submit" [disabled]="isSubmitting">
+            <span *ngIf="!isSubmitting">Envoyer le message <i class="fas fa-paper-plane"></i></span>
+            <span *ngIf="isSubmitting">Envoi en cours... <i class="fas fa-spinner fa-spin"></i></span>
+          </button>
+
+          <div class="success-message" *ngIf="submitSuccess">
+            <i class="fas fa-check-circle"></i>
+            Message envoyé avec succès ! Nous vous contacterons rapidement.
+          </div>
+
+          <div class="error-message" *ngIf="submitError">
+            <i class="fas fa-exclamation-circle"></i>
+            Une erreur s'est produite. Veuillez réessayer.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

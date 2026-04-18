@@ -1,0 +1,79 @@
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <div class="footer-logo">
+          <i class="fas fa-broom"></i>
+          <span>Sama Nourou Company</span>
+        </div>
+        <p>
+          Votre partenaire de confiance pour un nettoyage professionnel de qualité.
+          Nous redonnons vie à vos surfaces avec expertise et savoir-faire.
+        </p>
+        <div class="social-links">
+          <a *ngFor="let social of socialLinks"
+             [href]="social.url"
+             target="_blank"
+             class="social-link"
+             [style.background]="social.color">
+            <i [class]="social.icon"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>Liens rapides</h3>
+        <ul class="footer-links">
+          <li *ngFor="let link of quickLinks">
+            <a (click)="scrollTo(link.link)">
+              <i class="fas fa-chevron-right"></i>
+              {{ link.name }}
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Nos services</h3>
+        <ul class="footer-links">
+          <li *ngFor="let service of services">
+            <a>
+              <i class="fas fa-check-circle"></i>
+              {{ service }}
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Newsletter</h3>
+        <p>Recevez nos offres spéciales et actualités</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Votre email">
+          <button>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </div>
+        <div class="contact-info-footer">
+          <p>
+            <i class="fas fa-phone"></i>
+            +221 78 123 45 67
+          </p>
+          <p>
+            <i class="fas fa-envelope"></i>
+            contact&#64;samanourou.com
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; {{ currentYear }} Sama Nourou Company. Tous droits réservés.</p>
+      <div class="footer-bottom-links">
+        <a>Mentions légales</a>
+        <a>Politique de confidentialité</a>
+        <a>CGV</a>
+      </div>
+    </div>
+  </div>
+</footer>
