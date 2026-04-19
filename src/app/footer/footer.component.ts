@@ -11,13 +11,6 @@ import { CommonModule } from '@angular/common';
 export class FooterComponent {
   currentYear = new Date().getFullYear();
 
-  socialLinks = [
-    { icon: 'fab fa-facebook-f', url: 'https://facebook.com', color: '#1877f2' },
-    { icon: 'fab fa-instagram', url: 'https://instagram.com', color: '#e4405f' },
-    { icon: 'fab fa-twitter', url: 'https://twitter.com', color: '#1da1f2' },
-    { icon: 'fab fa-linkedin-in', url: 'https://linkedin.com', color: '#0077b5' },
-    { icon: 'fab fa-youtube', url: 'https://youtube.com', color: '#ff0000' }
-  ];
 
   quickLinks = [
     { name: 'Accueil', link: 'accueil' },

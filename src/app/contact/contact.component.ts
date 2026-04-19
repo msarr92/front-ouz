@@ -45,6 +45,22 @@ window: any;
   }
 
   callPhone(): void {
-    window.location.href = 'tel:+221781234567';
+    window.location.href = 'tel:+221 78 680 27 60';
   }
+
+  // AJOUTEZ CETTE MÉTHODE pour Google Maps
+  openGoogleMaps(): void {
+    window.open('https://maps.app.goo.gl/PhanKdmDLKDfyHbF7?g_st=ic', '_blank');
+  }
+
+  // Alternative avec plusieurs options de carte
+  openMap(): void {
+    // Option 1: Google Maps
+    window.open('https://maps.app.goo.gl/PhanKdmDLKDfyHbF7?g_st=ic', '_blank');
+
+    // Option 2: Si vous voulez une adresse spécifique
+    // const address = 'Dakar, Sénégal';
+    // window.open(`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`, '_blank');
+  }
+
 }

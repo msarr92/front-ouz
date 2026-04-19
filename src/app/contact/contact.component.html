@@ -12,33 +12,12 @@
             <i class="fas fa-phone-alt"></i>
           </div>
           <h3>Téléphone</h3>
-          <p>+221 78 123 45 67</p>
+          <p>+221 78 680 27 60</p>
           <button class="btn-call" (click)="callPhone()">
             <i class="fas fa-phone"></i> Appeler
           </button>
         </div>
 
-        <div class="info-card">
-          <div class="info-icon">
-            <i class="fab fa-whatsapp"></i>
-          </div>
-          <h3>WhatsApp</h3>
-          <p>+221 78 123 45 67</p>
-          <button class="btn-whatsapp" (click)="openWhatsApp()">
-            <i class="fab fa-whatsapp"></i> WhatsApp
-          </button>
-        </div>
-
-        <div class="info-card">
-          <div class="info-icon">
-            <i class="fas fa-envelope"></i>
-          </div>
-          <h3>Email</h3>
-          <p>contact&#64;samanourou.com</p>
-          <button class="btn-email" (click)="window.location.href='mailto:contact@samanourou.com'">
-            <i class="fas fa-envelope"></i> Envoyer un email
-          </button>
-        </div>
 
         <div class="info-card">
           <div class="info-icon">
@@ -46,7 +25,7 @@
           </div>
           <h3>Adresse</h3>
           <p>Dakar, Sénégal</p>
-          <button class="btn-map" (click)="window.open('https://maps.google.com/?q=Dakar+Sénégal', '_blank')">
+          <button class="btn-map" (click)="openGoogleMaps()">
             <i class="fas fa-map-marker-alt"></i> Voir sur la carte
           </button>
         </div>
